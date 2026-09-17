@@ -1,16 +1,31 @@
-## Hi there 👋
+# Clark
 
-<!--
-**yasserrr15/Yasserrr15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Web Developer | AI Builder
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=4000&pause=1000&lines=Building+web+applications;Automating+with+AI;Learning+every+day)
+
+---
+
+## Tech Stack
+
+JavaScript, Python, Kotlin, SQL, React, Node.js, Firebase, Git
+
+---
+
+## What I Do
+
+- Web development
+- AI automation
+- Random experiments
+
+---
+
+## Contact
+
+yasser.bouchankou.7ea@itb.cat
+
+---
+
+Made with code
