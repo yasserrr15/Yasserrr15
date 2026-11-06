@@ -10,7 +10,7 @@
 
 ## Tech Stack
 
-JavaScript, Python, Kotlin, SQL, React, Node.js, Firebase, Git
+JavaScript, Python, Kotlin, SQL, Holy C, Node.js, Rust
 
 ---
 
